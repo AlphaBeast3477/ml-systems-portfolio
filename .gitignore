@@ -1,0 +1,52 @@
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Quantization artifacts
+*.onnx
+*.trt
+*.encodings
+
+# Raw inference inputs/outputs
+*.raw
+*.npy
+
+# Input manifests
+input_list*.txt
+*_input_list.txt
+Pt_Cloud_input_list.txt
+
+# Data directories
+data/
+datasets/
+
+# Calibration cache
+calibration.cache
+*.cache
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.python-version
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
